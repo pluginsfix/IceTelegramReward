@@ -1,0 +1,23 @@
+name: IceTelegramReward
+version: '${project.version}'
+main: pluginsfix.icetelegramreward.IceTelegramReward
+api-version: '1.21'
+author: pluginsfix
+description: Telegram channel subscription reward plugin for Paper and Folia
+folia-supported: true
+
+commands:
+  tgreward:
+    description: Claim Telegram subscription reward
+    aliases:
+      - tg
+      - telegramreward
+    permission: icetelegramreward.use
+
+permissions:
+  icetelegramreward.use:
+    description: Use /tgreward command
+    default: true
+  icetelegramreward.admin:
+    description: Reload IceTelegramReward configuration
+    default: op

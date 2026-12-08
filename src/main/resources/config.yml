@@ -1,0 +1,11 @@
+enabled: true
+bot-token: "PUT_YOUR_BOT_TOKEN_HERE"
+bot-username: "iceworldfreebot"
+channel-username: "@iceworldpw"
+code-ttl-seconds: 600
+poll-timeout-seconds: 20
+
+reward-commands:
+  - "points give {player} 50"
+  - "eco give {player} 2500"
+  - "cases give {player} free 1"

@@ -1,0 +1,26 @@
+messages:
+  no-permission:
+    - "[message] &f㒛 &#00BDFF&lICEWORLD &8» &fУ вас недостаточно &#FF4D4Dправ &fдля этой команды."
+    - "[sound] ENTITY_VILLAGER_NO 1.0 1.0"
+  player-only:
+    - "[message] &f㒛 &#00BDFF&lICEWORLD &8» &fЭта команда доступна только &#FF4D4Dигрокам&f."
+  reloaded:
+    - "[message] &f㒛 &#00BDFF&lICEWORLD &8» &fКонфигурация Telegram-наград &#00BDFFперезагружена&f."
+    - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP 1.0 1.2"
+  already-claimed:
+    - "[message] &f㒛 &#00BDFF&lICEWORLD &8» &fВы уже получили награду за подписку на &#00BDFF{channel}&f!"
+    - "[sound] ENTITY_VILLAGER_NO 0.8 1.2"
+  not-configured:
+    - "[message] &f㒛 &#00BDFF&lICEWORLD &8» &fTelegram-бот временно &#FF4D4Dне настроен&f."
+  link-prompt:
+    - "[message] &f㒛 &#00BDFF&lICEWORLD &8» &fПодпишитесь на канал &#00BDFF{channel}&f!"
+    - "[message] &f㒛 &fВаш код привязки: &#00BDFF{code}"
+  link-button-text: "&f㒛 &#00BDFF&l[НАЖМИТЕ, ЧТОБЫ ПЕРЕЙТИ К БОТУ]"
+  link-button-hover: "&#00BDFF▶ &fОткрыть @{bot} в Telegram"
+  reward-claimed:
+    - "[message] &f㒛 &#00BDFF&lICEWORLD &8» &fСпасибо за подписку на &#00BDFF{channel}&f! Награда выдана!"
+    - "[sound] ENTITY_PLAYER_LEVELUP 1.0 1.2"
+  telegram-invalid-code: "Код не найден или истёк. Получите новый код в игре командой /tgreward."
+  telegram-already-claimed: "Вы уже получали награду на этот Telegram-аккаунт или игровой ник."
+  telegram-not-subscribed: "Вы ещё не подписаны на канал {channel}! Подпишитесь и снова отправьте код: {code}"
+  telegram-success: "Подписка подтверждена! Награда выдана игроку {player} на сервере IceWorld."
